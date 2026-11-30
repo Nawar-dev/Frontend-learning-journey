@@ -1,0 +1,132 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.quiz-app{
+    position: relative;
+    text-align: center;
+    background-color: #00ffff1f;
+    padding: 20px;
+    border: 2px dashed;
+    display: inline-block;
+    border-radius: 5px;
+    transform: translateX(-50%);
+    left: 50%;
+        width: 60%;
+}
+.quiz-app .info{
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    font-weight: 600;
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+.quiz-app .question-area{
+    text-align: left;
+    margin: 20px;
+    font-size: 25px;
+    font-weight: bold;
+    border-bottom: 1px solid;
+    padding-bottom: 20px;
+}
+.quiz-app .answer-area{
+    text-align: left;
+    margin: 20px;
+    font-size: 20px;
+    font-weight: 400;
+}
+.quiz-app .answer-area .answer{
+    margin-top: 20px;
+}
+.quiz-app .answer-area .answer input[type="radio"]{
+    cursor: pointer;
+    transform:scale(1.5);
+    -webkit-transform:scale(1.5);
+    -moz-transform:scale(1.5);
+    -ms-transform:scale(1.5);
+    -o-transform:scale(1.5);
+    margin-right: 10px;
+}
+.quiz-app .answer-area .answer label{
+    cursor: pointer;
+    transition: 0.3s;
+}
+.quiz-app .answer-area .answer input[type="radio"]:checked + label{
+    color:#ff003e;
+}
+.quiz-app .answer-area .answer input[type="radio"]:hover + label,
+.quiz-app .answer-area .answer label:hover{
+    color:#ff003e;
+}
+.quiz-app .submit{
+    padding: 20px;
+    width: calc(100% - 20px);
+    border: none;
+    background-color: #3f4fc2c4;
+    font-size: 25px;
+    color: white;
+    font-weight: bold;
+    border-radius: 15px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    -webkit-transition: 0.3s;
+    -moz-transition: 0.3s;
+    -ms-transition: 0.3s;
+    -o-transition: 0.3s;
+}
+.quiz-app .submit:hover{
+    background-color: #1c33d6;
+}
+.quiz-app .bullets{
+    margin-top: 20px;
+    background-color: #eee;
+    display: inline-block;
+    padding: 15px;
+    border-radius: 15px;
+}
+.quiz-app .bullets span{
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background-color: #2196f39e;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    margin: 0 3px;
+}
+.quiz-app .bullets span.on{
+    border:2px solid;
+    width: 22px;
+    height: 22px;
+    background-color: #4670d2e7;
+}
+.quiz-app .result-area{
+    display: none;
+    margin: 20px 0;
+    font-size: 25px;
+    background-color: lightyellow;
+    border-radius: 10px;
+    padding: 20px;
+    font-weight: bold;
+    color: tomato;
+    border: 1px solid;
+}
+.quiz-app .timer{
+    background-color: white;
+    width: 90px;
+    height: 30px;
+    border-radius: 8px;
+    position: absolute;
+    right: 28px;
+    bottom: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    border: 2px dashed;
+}

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="game-over">
+        Game Over!
+        <button>Restart</button>
+    </div>
+    <div class="start">
+        <button>Start Game</button>
+        <button class="remove">Remove Old Score</button>
+    </div>
+    <h1>Memory Game</h1> 
+    <div class="container">
+        <header>
+            <div class="name">Hello : <span></span></div>
+            <div class="timer"></div>
+            <div class="tries">Wrong Tries : <span>0</span></div>
+        </header>
+    <!-- <main>
+        
+        <div class="game-block" data-technology="c++">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/OIP (1).webp" alt=""> 
+            </div>
+        </div>
+        <div class="game-block" data-technology="c++">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/OIP (1).webp" alt=""> 
+            </div>
+        </div>
+        
+        <div class="game-block" data-technology="php">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/OIP (2).webp" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="php">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/OIP (2).webp" alt="">
+            </div>
+        </div>
+        
+        <div class="game-block" data-technology="c">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/OIP (3).webp" alt=""> 
+            </div>
+        </div>
+        <div class="game-block" data-technology="c">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/OIP (3).webp" alt="">  
+            </div>
+        </div>
+        
+        <div class="game-block" data-technology="web">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/OIP (4).webp" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="web">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/OIP (4).webp" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="js">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/OIP (5).webp" alt="">  
+            </div>
+        </div>
+        <div class="game-block" data-technology="js">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/OIP (5).webp" alt="">  
+            </div>
+        </div>
+        
+        <div class="game-block" data-technology="css">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/OIP (6).webp" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="css">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/OIP (6).webp" alt=""> 
+            </div>
+        </div>
+        
+        <div class="game-block" data-technology="react">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/OIP (7).webp" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="react">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/OIP (7).webp" alt=""> 
+            </div>   
+        </div>
+        
+        <div class="game-block" data-technology="python">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/OIP.webp" alt="">
+            </div>    
+        </div>
+        <div class="game-block" data-technology="python">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/OIP.webp" alt="">
+            </div>
+        </div>
+        
+        <div class="game-block" data-technology="programming">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/download.webp" alt="">
+            </div>  
+        </div>
+        <div class="game-block" data-technology="programming">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/download.webp" alt="">
+            </div>  
+        </div>
+        
+        <div class="game-block" data-technology="html">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/OIP8.webp" alt=""> 
+            </div>
+        </div>
+        <div class="game-block" data-technology="html">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/OIP8.webp" alt="">
+            </div>  
+        </div>
+        
+    </main> -->
+        <main></main>
+    <div class="player-score">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Player Name</th>
+                        <th>Wrong Tries</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <footer>This Game Is Developed By &copy;Me</footer>
+    <audio id="success" src="audio/(Ding) Success sound effect _ Best sound(MP3_128K).mp3" preload="auto"></audio>
+    <audio id="fail" src="audio/Fail sound effect(MP3_128K).mp3" preload="auto"></audio>
+    <audio id="success-end" src="audio/Game Win Sound Effect (_8)(MP3_128K).mp3" preload="auto"></audio>
+    <script src="main.js"></script>
+</body>
+</html>

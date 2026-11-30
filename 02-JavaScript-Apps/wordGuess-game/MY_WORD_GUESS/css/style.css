@@ -1,0 +1,199 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eee;
+}
+:root{
+    --main-color:rgb(219, 45, 10);
+}
+h1{
+    text-align: center;
+    background-color: white;
+    padding:20px;
+    margin-bottom:20px;
+    margin-top:0;
+}
+footer{
+    position: fixed;
+    width:100%;
+    text-align: center;
+    background-color: grey;
+    padding:20px;
+    bottom:0;
+    left:0;
+    font-size: 25px;
+    font-weight: bold;
+    color:white;
+}
+.guess-game{
+    display: flex;
+    justify-content: space-between;
+    width:1000px;
+    align-items: flex-start;
+    margin:50px auto;
+        .game-area{
+            .disabled-input{
+                opacity: 0.3;
+                input{
+                    cursor: no-drop;
+                }
+            }
+            .inputs{
+                div{
+                    display: flex;
+                    align-items: center;
+                    margin-bottom: 20px;
+                    span{
+                        font-size: 20px;
+                        font-weight: bold;
+                        background-color: #213ddf;
+                        color:white;
+                        padding:15px;
+                        border-radius: 6px;
+                        -webkit-border-radius: 6px;
+                        -moz-border-radius: 6px;
+                        -ms-border-radius: 6px;
+                        -o-border-radius: 6px;
+                    }
+                    input{
+                        width:50px;
+                        height: 50px;
+                        margin:0 5px;
+                        border:none;
+                        border-radius: 6px;
+                        caret-color: red;
+                        font-size: 40px;
+                        text-align: center;
+                        border: 1px solid;
+                        border-bottom-color:transparent;
+                        &:focus {
+                            outline: none;
+                            border-bottom: 2px solid var(--main-color);
+                        }
+                        &.in-place{
+                            background-color: rgba(13, 210, 13, 0.991);
+                            opacity: 0.7;
+                            
+                        }
+                        &.not-in-place{
+                            background-color: rgba(218, 133, 14, 0.991);
+                            opacity: 0.7;
+                        }
+                        &.no{
+                            background-color: rgba(210, 43, 13, 0.991);
+                            opacity: 0.7;
+                        }
+                        
+                    }
+                    
+                }
+            }
+            .control{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                button:disabled{
+                    opacity: 0.3;
+                    cursor: no-drop;
+                }
+                .check{
+                    border:none;
+                    background-color: var(--main-color);
+                    padding:20px;
+                    flex:1;
+                    border-radius: 6px;
+                    -webkit-border-radius: 6px;
+                    -moz-border-radius: 6px;
+                    -ms-border-radius: 6px;
+                    -o-border-radius: 6px;
+                    margin-right:10px;
+                    font-size: 30px;
+                    color:white;
+                    font-weight: bold;
+                    cursor: pointer;
+                    }
+                .hint{
+                    border:none;
+                    background-color: greenyellow;
+                    padding:20px;
+                    font-size: 30px;
+                    color:white;
+                    font-weight: bold;
+                    cursor: pointer;
+                    border-radius: 6px;
+                    -webkit-border-radius: 6px;
+                    -moz-border-radius: 6px;
+                    -ms-border-radius: 6px;
+                    -o-border-radius: 6px;
+                }
+            }
+            .message{
+                text-align: center;
+                margin-top:20px;
+                font-size: 30px;
+                span{
+                    color:rgb(255, 77, 0);
+                    font-weight: bold;
+                    font-size: 35px;
+                }
+            }
+        }
+    .game-side{
+        width:350px;
+        .game-colors{
+            background-color: white;
+            padding:20px;
+            font-weight: bold;
+            margin: 20px 0;
+            .color{
+                display: flex;
+                align-items: center;
+                margin-bottom:20px;
+            }
+            .color > span{
+                background-color: red;
+                width:30px;
+                height: 30px;
+                display: block;
+                margin-right:10px;
+                border-radius:50%;
+                -webkit-border-radius:50%;
+                -moz-border-radius:50%;
+                -ms-border-radius:50%;
+                -o-border-radius:50%;
+            }
+            .in-place > span{
+                background-color: rgba(13, 210, 13, 0.991);
+            }
+            .not-in-place > span{
+                background-color: rgba(218, 133, 14, 0.991);
+            }
+            .no > span{
+                background-color: rgba(210, 43, 13, 0.991);
+            }
+        }
+        .game-help{
+            background-color: white;
+            border:2px solid #ccc;
+            width:100%;
+            padding:20px;
+            color:#3c3c3c;
+            font-weight: bold;
+            font-size: 20px;
+        }
+    }
+}
+
+@media (max-width:767px) {
+    .guess-game{
+        max-width: 100%;
+        flex-direction: column;
+        justify-content: center;
+    }
+    footer{       
+        font-size: 20px;
+    }
+}
